@@ -35,32 +35,12 @@ Reports
 Image validation:
 https://applitools.atlassian.net/wiki/spaces/Java/pages/1540579/Images+SDKs+-+Java
 
-GxDash POC server:
-------------------
-Omveer Ujjawal	11:35 AM
- http://10.5.10.117/GxDash/ 
-Me:	11:35 AM
-ok 
-Omveer Ujjawal	11:35 AM
-and database on POC server  
-GXDASH_QA_1 
-application user name and password is 
-admin , admin 
-Database detail is 
-GBWEGLSQLPOC 
-username : gmap1 and password is : Galaxy@123 
-if required any thing please let me know 
-
 Hibernate record processing:
 How does the hibernate process the records and how.
 https://dzone.com/articles/bulk-fetching-hibernate
 
 spring boot with mysql example:
 https://www.concretepage.com/spring-boot/spring-boot-rest-jpa-hibernate-mysql-example
-
-Project: PMx-Automation/gxqaautomation
-TFS url: http://10.3.10.46:8080/tfs/TFS_GalaxE_Projects/
-
 
 -Dserver.port=8181
 
